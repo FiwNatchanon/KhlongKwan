@@ -243,6 +243,15 @@
         return;
       }
 
+      const heroNavBtn = e.target.closest('[data-hero-nav]');
+      if (heroNavBtn) {
+        const direction = heroNavBtn.dataset.heroNav === 'next' ? 1 : -1;
+        const nextSlide = (state.slide + direction + HERO_SLIDES.length) % HERO_SLIDES.length;
+        setHeroSlide(nextSlide);
+        restartHeroAutoplay();
+        return;
+      }
+
       if (e.target === $('#productModal') || e.target === $('#checkout')) {
         closeModal(e.target);
       }
