@@ -16,51 +16,12 @@
 <body class="bg-ivory font-thai font-light text-brown">
 
   <!-- Announcement Bar -->
-  <div class="bg-burgundy px-3 py-2 text-center text-[11px] tracking-[0.12em] text-white">
-    COMPLIMENTARY GIFT BOX · THAI-INSPIRED HANDCRAFTED DETAILS
+  <div class="bg-burgundy px-3 py-2 text-center text-[11px] tracking-[0.12em] text-white" data-th="ฟรีกล่องของขวัญ · รายละเอียดงานฝีมือแรงบันดาลใจจากไทย" data-en="COMPLIMENTARY GIFT BOX · THAI-INSPIRED HANDCRAFTED DETAILS">
+    ฟรีกล่องของขวัญ · รายละเอียดงานฝีมือแรงบันดาลใจจากไทย
   </div>
 
-  <!-- Navbar Component -->
-  <header class="sticky top-0 z-20 flex h-[65px] items-center justify-between border-b border-line bg-ivory/95 px-[18px] backdrop-blur-md md:h-[76px] md:px-[5vw]">
-    <!-- Logo (left on mobile, stays left on desktop) -->
-    <a class="inline-flex shrink-0 items-center no-underline" href="#home" aria-label="Khlongkwan Home">
-      <img src="./asset/logo.png" alt="Khlongkwan — คล้องขวัญ" class="block h-[46px] w-auto object-contain md:h-[58px]">
-    </a>
-
-    <!-- Desktop nav links (hidden on mobile) -->
-    <nav
-      class="hidden items-start gap-6 border-b border-line bg-ivory p-[22px] max-md:absolute max-md:left-0 max-md:right-0 max-md:top-[65px] max-md:flex-col max-md:z-30 md:flex md:items-center md:gap-3 md:border-b-0 md:bg-transparent md:p-0 lg:gap-6"
-      id="navlinks"
-      aria-label="Primary navigation"
-    >
-
-    <!-- Right controls: TH/EN, Cart, Hamburger (mobile only) -->
-    <div class="flex items-center gap-[15px]">
-      <button
-        class="relative border-0 bg-transparent text-[18px] text-burgundy"
-        id="langToggle"
-        type="button"
-        title="Switch language"
-      >TH/EN</button>
-      <button
-        class="relative inline-grid h-[34px] w-[34px] place-items-center rounded-full border-0 bg-transparent text-[18px] text-burgundy transition duration-300 ease-spring hover:-translate-y-px hover:scale-[1.08] hover:bg-burgundy/[0.07] active:scale-[0.92] active:duration-100"
-        id="cartOpen"
-        type="button"
-        aria-label="Shopping bag"
-      >
-        ♧<span
-          class="absolute -right-[9px] -top-[7px] grid h-4 w-4 place-items-center rounded-full bg-burgundy font-thai text-[9px] text-white transition-transform duration-300 ease-spring"
-          id="cartCount"
-        >0</span>
-      </button>
-      <button
-        class="relative block border-0 bg-transparent text-[22px] leading-none text-burgundy md:hidden"
-        id="menuToggle"
-        type="button"
-        aria-label="Open menu"
-      >☰</button>
-    </div>
-  </header>
+  <!-- Navbar is rendered from the reusable component in scripts/components.js -->
+  <div id="siteHeader"></div>
 
   <main>
 
@@ -69,24 +30,24 @@
       <img
         id="heroImage"
         alt="Khlongkwan campaign hero image"
-        class="block h-full w-full object-cover object-[62%_center] saturate-[0.94] md:object-[center_55%]"
+        class="block h-full w-full touch-pan-y cursor-grab select-none object-cover object-[62%_center] saturate-[0.94] active:cursor-grabbing md:object-[center_55%]"
       >
       <div
         class="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(42,23,22,0.48),rgba(42,23,22,0.12)_53%,transparent_80%)]"
         aria-hidden="true"
       ></div>
       <div class="absolute bottom-[11%] left-[7%] right-[7%] z-[2] max-w-[490px] text-white [text-shadow:0_2px_18px_rgba(75,41,38,0.33)] md:bottom-auto md:left-[9%] md:right-auto md:top-1/2 md:-translate-y-1/2">
-        <div class="text-[10px] uppercase tracking-[0.27em]">THE THAI-INSPIRED HANDBAG · 2026</div>
-        <h1 class="my-[18px] mb-[14px] font-serif text-[52px] font-medium leading-[0.98] md:text-[clamp(44px,6vw,82px)]">
+        <div class="text-[10px] uppercase tracking-[0.27em]" data-th="กระเป๋าแรงบันดาลใจจากไทย · 2026" data-en="THE THAI-INSPIRED HANDBAG · 2026">กระเป๋าแรงบันดาลใจจากไทย · 2026</div>
+        <h1 class="my-[18px] mb-[14px] font-serif text-[52px] font-medium leading-[0.98] md:text-[clamp(44px,6vw,82px)]" data-th-html="งดงามเหนือกาลเวลา,<br><i>สีสันเหนือคำบรรยาย</i>" data-en-html="Beyond Beauty,<br><i>Beyond Colors.</i>">
           Beyond Beauty,<br><i>Beyond Colors.</i>
         </h1>
-        <p class="max-w-[360px] text-[12px] leading-[1.9] md:text-[14px]">
+        <p class="max-w-[360px] text-[12px] leading-[1.9] md:text-[14px]" data-th="มากกว่าสีสัน คือภาพสะท้อนตัวตนของคุณ กระเป๋าที่ถักทอเสน่ห์ไทยให้กลายเป็นสไตล์ของคุณ" data-en="More than a color, a reflection of who you are. A Thai-inspired bag woven into your personal style.">
           More than a color, a reflection of who you are. กระเป๋าที่ถักทอเสน่ห์ไทย ให้กลายเป็นสไตล์ของคุณ
         </p>
         <a
           class="mt-[18px] inline-flex items-center justify-center gap-3 border border-white bg-transparent px-[25px] py-[13px] text-[11px] tracking-[0.12em] text-white no-underline transition duration-200 hover:bg-white hover:text-burgundy"
-          href="#collection"
-        >DISCOVER THE COLLECTION ↗</a>
+          href="#collection" data-th="ค้นพบคอลเลกชัน ↗" data-en="DISCOVER THE COLLECTION ↗"
+        >ค้นพบคอลเลกชัน ↗</a>
       </div>
       <div class="absolute bottom-[25px] left-1/2 z-[3] flex -translate-x-1/2 gap-[9px]" aria-label="Hero slide controls">
         <button class="h-[7px] w-[25px] rounded-[20px] border border-white bg-white p-0 transition-all duration-200" type="button" data-slide="0" aria-label="Slide 1"></button>
@@ -97,16 +58,18 @@
 
     <!-- 2. Brand Story -->
     <section class="grid grid-cols-1 items-center gap-7 bg-[#f1e6db] px-[6vw] py-[70px] md:grid-cols-2 md:gap-[7vw] md:px-[7vw] md:py-[100px]" id="story">
-      <img data-asset="editorial" alt="Khlongkwan editorial campaign" class="max-h-[570px] w-full object-cover">
+      <div class="aspect-[4/5] max-h-[570px] w-full overflow-hidden">
+        <img data-asset="editorial" alt="Khlongkwan editorial campaign" class="h-full w-full object-cover">
+      </div>
       <div>
-        <div class="text-[10px] uppercase tracking-[0.25em] text-gold">A STORY WOVEN WITH LOVE</div>
-        <h2 class="my-3 font-serif text-[39px] font-medium leading-[1.12] text-burgundy md:text-[48px]">
+        <div class="text-[10px] uppercase tracking-[0.25em] text-gold" data-th="เรื่องราวที่ถักทอด้วยความรัก" data-en="A STORY WOVEN WITH LOVE">เรื่องราวที่ถักทอด้วยความรัก</div>
+        <h2 class="my-3 font-serif text-[39px] font-medium leading-[1.12] text-burgundy md:text-[48px]" data-th-html="มรดกไทยใน<br><i>ทุกรายละเอียด</i>" data-en-html="Heritage, in<br><i>every detail.</i>">
           Heritage, in<br><i>every detail.</i>
         </h2>
-        <p class="max-w-[480px] text-[13px] leading-[2.1]">
+        <p class="max-w-[480px] text-[13px] leading-[2.1]" data-th="คล้องขวัญเกิดจากความตั้งใจที่จะนำเสน่ห์ของผ้าไทยและงานประณีตแบบดั้งเดิม มาตีความใหม่ให้เข้ากับผู้หญิงยุคปัจจุบัน ทุกใบจึงเป็นมากกว่ากระเป๋า แต่เป็นรายละเอียดเล็ก ๆ ที่สะท้อนตัวตน ความทรงจำ และความงดงามในแบบของคุณ" data-en="Khlongkwan reimagines the charm of Thai textiles and traditional craftsmanship for the modern woman. Every bag is more than an accessory—it reflects your identity, memories, and beauty.">
           คล้องขวัญเกิดจากความตั้งใจที่จะนำเสน่ห์ของผ้าไทยและงานประณีตแบบดั้งเดิม มาตีความใหม่ให้เข้ากับผู้หญิงยุคปัจจุบัน ทุกใบจึงเป็นมากกว่ากระเป๋า แต่เป็นรายละเอียดเล็ก ๆ ที่สะท้อนตัวตน ความทรงจำ และความงดงามในแบบของคุณ
         </p>
-        <p class="mt-3 max-w-[480px] text-[13px] leading-[2.1]">
+        <p class="mt-3 max-w-[480px] text-[13px] leading-[2.1]" data-th="แรงบันดาลใจจากลวดลายผ้าไทย ผสานลูกไม้ โบว์ และเครื่องประดับมุกอย่างร่วมสมัย เพื่อให้มรดกทางวัฒนธรรมเดินทางไปกับคุณได้ในทุกวัน" data-en="Inspired by Thai textiles, lace, bows, and pearls come together in a contemporary design—bringing cultural heritage along with you every day.">
           แรงบันดาลใจจากลวดลายผ้าไทย ผสานลูกไม้ โบว์ และเครื่องประดับมุกอย่างร่วมสมัย เพื่อให้มรดกทางวัฒนธรรมเดินทางไปกับคุณได้ในทุกวัน
         </p>
         <div class="mt-[26px] font-serif text-[29px] italic text-burgundy">Khlongkwan</div>
@@ -116,9 +79,9 @@
     <!-- 3. Signature Collection (Populated by app.js) -->
     <section class="bg-ivory px-[6vw] py-[70px] md:px-[7vw] md:py-[100px]" id="collection">
       <div class="mx-auto mb-12 max-w-[650px] text-center">
-        <div class="text-[10px] uppercase tracking-[0.25em] text-gold">THE SIGNATURE COLLECTION</div>
-        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy">Find your forever color.</h2>
-        <p class="text-[13px] leading-[1.9] text-[#806d62]">หนึ่งดีไซน์ ห้าสีสันที่มีเรื่องราว เลือกเฉดที่ใช่ แล้วพกพาความเป็นคุณไปทุกที่</p>
+        <div class="text-[10px] uppercase tracking-[0.25em] text-gold" data-th="คอลเลกชันซิกเนเจอร์" data-en="THE SIGNATURE COLLECTION">คอลเลกชันซิกเนเจอร์</div>
+        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy" data-th="ค้นพบสีที่เป็นคุณ" data-en="Find your forever color.">ค้นพบสีที่เป็นคุณ</h2>
+        <p class="text-[13px] leading-[1.9] text-[#806d62]" data-th="หนึ่งดีไซน์ ห้าสีสันที่มีเรื่องราว เลือกเฉดที่ใช่ แล้วพกพาความเป็นคุณไปทุกที่" data-en="One design, five colors with a story. Choose your shade and take your style everywhere.">หนึ่งดีไซน์ ห้าสีสันที่มีเรื่องราว เลือกเฉดที่ใช่ แล้วพกพาความเป็นคุณไปทุกที่</p>
       </div>
       <div class="grid grid-cols-2 gap-x-3 gap-y-[26px] md:grid-cols-3 md:gap-4 md:gap-y-[35px] lg:grid-cols-5" id="products"></div>
     </section>
@@ -126,9 +89,9 @@
     <!-- 4. Color Stories (Populated by app.js) -->
     <section class="bg-[#efe5dc] px-[6vw] py-[70px] md:px-[7vw] md:py-[100px]" id="colors">
       <div class="mx-auto mb-12 max-w-[650px] text-center">
-        <div class="text-[10px] uppercase tracking-[0.25em] text-gold">A PALETTE OF PERSONALITIES</div>
-        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy">Color has a story.</h2>
-        <p class="text-[13px] leading-[1.9] text-[#806d62]">แต่ละสีมีความหมาย และแต่ละความหมายก็มีเสน่ห์ในแบบของตัวเอง</p>
+        <div class="text-[10px] uppercase tracking-[0.25em] text-gold" data-th="พาเลตต์แห่งตัวตน" data-en="A PALETTE OF PERSONALITIES">พาเลตต์แห่งตัวตน</div>
+        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy" data-th="ทุกสีมีเรื่องราว" data-en="Color has a story.">ทุกสีมีเรื่องราว</h2>
+        <p class="text-[13px] leading-[1.9] text-[#806d62]" data-th="แต่ละสีมีความหมาย และแต่ละความหมายก็มีเสน่ห์ในแบบของตัวเอง" data-en="Every color has meaning, and every meaning has its own charm.">แต่ละสีมีความหมาย และแต่ละความหมายก็มีเสน่ห์ในแบบของตัวเอง</p>
       </div>
       <div class="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-[18px] lg:grid-cols-5" id="colorGrid"></div>
     </section>
@@ -139,7 +102,7 @@
         <div class="grid grid-cols-1 items-stretch gap-5 md:grid-cols-[minmax(0,2.68fr)_minmax(190px,1fr)] md:gap-6">
           <div class="flex min-w-0 items-center">
             <img
-              src="./asset/placeholder.png"
+              src="./asset/Quiz-post.png"
               alt="แบบทดสอบบุคลิกภาพ คุณเหมาะกับกระเป๋า KhlongKwan สีไหน?"
               class="block h-auto w-full rounded"
             >
@@ -158,7 +121,7 @@
               rel="noopener"
               class="flex min-h-[54px] w-full max-w-[220px] flex-none items-center justify-center rounded-md bg-ivory px-4 py-3 text-center no-underline shadow-[0_6px_18px_rgba(34,8,15,0.18)] transition duration-300 ease-spring hover:-translate-y-1 hover:scale-[1.03] hover:shadow-[0_12px_26px_rgba(34,8,15,0.28)] focus-visible:outline-none active:-translate-y-0.5 active:scale-[0.99] md:max-w-none md:flex-1"
             >
-              <span class="whitespace-nowrap bg-[linear-gradient(135deg,#fde1b1_0%,#f0b97b_100%)] bg-clip-text font-chonburi text-[20px] leading-tight text-transparent drop-shadow-[0_1px_1px_rgba(117,35,52,0.45)] md:text-[clamp(18px,1.9vw,26px)]">Click to Quiz</span>
+              <span class="whitespace-nowrap bg-[linear-gradient(90deg,#752334_0%,#7b2335_33%,#762233_66%,#792436_100%)] bg-clip-text font-chonburi text-[20px] leading-tight text-transparent drop-shadow-[0_1px_1px_rgba(117,35,52,0.45)] md:text-[clamp(18px,1.9vw,26px)]" data-th="ทำแบบทดสอบ" data-en="Click to Quiz">ทำแบบทดสอบ</span>
             </a>
           </div>
         </div>
@@ -168,9 +131,9 @@
     <!-- 6. Lookbook -->
     <section class="bg-[#f8f0e9] px-[6vw] py-[70px] md:px-[7vw] md:py-[100px]" id="lookbook">
       <div class="mx-auto mb-12 max-w-[650px] text-center">
-        <div class="text-[10px] uppercase tracking-[0.25em] text-gold">STYLE JOURNAL · VOL.01</div>
-        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy">One bag, many moods.</h2>
-        <p class="text-[13px] leading-[1.9] text-[#806d62]">ไอเดียการแมตช์กระเป๋าคล้องขวัญ ตั้งแต่ลุคหวานละมุนไปจนถึง everyday chic</p>
+        <div class="text-[10px] uppercase tracking-[0.25em] text-gold" data-th="สไตล์เจอร์นัล · เล่ม 01" data-en="STYLE JOURNAL · VOL.01">สไตล์เจอร์นัล · เล่ม 01</div>
+        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy" data-th="หนึ่งใบ หลายสไตล์" data-en="One bag, many moods.">หนึ่งใบ หลายสไตล์</h2>
+        <p class="text-[13px] leading-[1.9] text-[#806d62]" data-th="ไอเดียการแมตช์กระเป๋าคล้องขวัญ ตั้งแต่ลุคหวานละมุนไปจนถึง everyday chic" data-en="Style your Khlongkwan bag, from soft and romantic to everyday chic.">ไอเดียการแมตช์กระเป๋าคล้องขวัญ ตั้งแต่ลุคหวานละมุนไปจนถึง everyday chic</p>
       </div>
       <div class="flex w-full items-center justify-center bg-[#f7f2ee]">
         <img data-asset="lookbook_six_looks" alt="Six styling looks with Khlongkwan bags" class="block max-h-[520px] w-full object-contain md:max-h-[760px]">
@@ -179,116 +142,76 @@
 
     <!-- 7. Craftsmanship -->
     <section class="grid grid-cols-1 items-center gap-7 px-[6vw] py-[70px] md:grid-cols-2 md:gap-[7vw] md:px-[7vw] md:py-[100px]" id="craft">
-      <img data-asset="craft" alt="Bag craftsmanship and material details" class="max-h-[590px] w-full object-cover">
+      <div class="aspect-[4/5] max-h-[570px] w-full overflow-hidden">
+        <img data-asset="craft" alt="Bag craftsmanship and material details" class="h-full w-full object-cover">
+      </div>
       <div>
-        <div class="text-[10px] uppercase tracking-[0.25em] text-gold">MADE TO BE REMEMBERED</div>
-        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy">
+        <div class="text-[10px] uppercase tracking-[0.25em] text-gold" data-th="สร้างสรรค์เพื่อความทรงจำ" data-en="MADE TO BE REMEMBERED">สร้างสรรค์เพื่อความทรงจำ</div>
+        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy" data-th-html="งานฝีมือ<br><i>ที่สัมผัสได้</i>" data-en-html="Craftsmanship<br><i>you can feel.</i>">
           Craftsmanship<br><i>you can feel.</i>
         </h2>
-        <p class="text-[13px] leading-[2]">
+        <p class="text-[13px] leading-[2]" data-th="ความงดงามที่เกิดจากการใส่ใจในทุกรายละเอียด ตั้งแต่การเลือกผ้า ลวดลาย ไปจนถึงส่วนประกอบตกแต่งที่ทำให้กระเป๋าแต่ละใบมีเอกลักษณ์" data-en="Beauty comes from care in every detail—from fabric and patterns to the finishing touches that make each bag unique.">
           ความงดงามที่เกิดจากการใส่ใจในทุกรายละเอียด ตั้งแต่การเลือกผ้า ลวดลาย ไปจนถึงส่วนประกอบตกแต่งที่ทำให้กระเป๋าแต่ละใบมีเอกลักษณ์
         </p>
         <ul class="my-4 list-disc pl-[18px] text-[13px] leading-[2.3]">
-          <li>ผ้าลวดลายไทยผสมผสานโทนสีร่วมสมัย</li>
-          <li>ดีเทลลูกไม้และโบว์ซาติน</li>
-          <li>อะไหล่โทนทองและเครื่องประดับมุก</li>
-          <li>สายกระเป๋าพร้อมห่วงเกี่ยวโลหะ</li>
+          <li data-th="ผ้าลวดลายไทยผสมผสานโทนสีร่วมสมัย" data-en="Thai-inspired textiles in contemporary colors">ผ้าลวดลายไทยผสมผสานโทนสีร่วมสมัย</li>
+          <li data-th="ดีเทลลูกไม้และโบว์ซาติน" data-en="Lace details and satin bows">ดีเทลลูกไม้และโบว์ซาติน</li>
+          <li data-th="อะไหล่โทนทองและเครื่องประดับมุก" data-en="Gold-tone hardware and pearl embellishments">อะไหล่โทนทองและเครื่องประดับมุก</li>
+          <li data-th="สายกระเป๋าพร้อมห่วงเกี่ยวโลหะ" data-en="Bag strap with metal clasp rings">สายกระเป๋าพร้อมห่วงเกี่ยวโลหะ</li>
         </ul>
-        <p class="text-[10px] leading-[1.7] text-[#967e72]">รายละเอียดวัสดุและกระบวนการผลิตในหน้านี้เป็นข้อมูลจำลองสำหรับต้นแบบเว็บไซต์</p>
+        <p class="text-[10px] leading-[1.7] text-[#967e72]" data-th="รายละเอียดวัสดุและกระบวนการผลิตในหน้านี้เป็นข้อมูลจำลองสำหรับต้นแบบเว็บไซต์" data-en="Material and production details on this page are illustrative prototype content.">รายละเอียดวัสดุและกระบวนการผลิตในหน้านี้เป็นข้อมูลจำลองสำหรับต้นแบบเว็บไซต์</p>
       </div>
     </section>
 
     <!-- 8. Gift Packaging -->
     <section class="bg-[#efe3dc] px-[6vw] py-[70px] md:px-[7vw] md:py-[100px]" id="packaging">
       <div class="mx-auto mb-12 max-w-[650px] text-center">
-        <div class="text-[10px] uppercase tracking-[0.25em] text-gold">A GIFT, BEFORE THE GIFT</div>
-        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy">Unbox the feeling.</h2>
-        <p class="text-[13px] leading-[1.9] text-[#806d62]">ประสบการณ์การเปิดกล่องที่ตั้งใจให้ทุกช่วงเวลาพิเศษกว่าที่เคย</p>
+        <div class="text-[10px] uppercase tracking-[0.25em] text-gold" data-th="ของขวัญก่อนถึงของขวัญ" data-en="A GIFT, BEFORE THE GIFT">ของขวัญก่อนถึงของขวัญ</div>
+        <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy" data-th="เปิดกล่อง เปิดความรู้สึก" data-en="Unbox the feeling.">เปิดกล่อง เปิดความรู้สึก</h2>
+        <p class="text-[13px] leading-[1.9] text-[#806d62]" data-th="ประสบการณ์การเปิดกล่องที่ตั้งใจให้ทุกช่วงเวลาพิเศษกว่าที่เคย" data-en="Thoughtful unboxing, designed to make every special moment feel even more memorable.">ประสบการณ์การเปิดกล่องที่ตั้งใจให้ทุกช่วงเวลาพิเศษกว่าที่เคย</p>
       </div>
       <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
         <div>
-          <img data-asset="product_scene" alt="Khlongkwan gift packaging" class="h-[260px] w-full object-cover md:h-[360px]">
-          <p class="mt-3 text-center text-[12px] tracking-[0.08em]">THE SIGNATURE GIFT SET</p>
+          <img data-asset="product_scene" alt="Khlongkwan gift packaging" class="aspect-[4/3] h-auto max-h-[400px] w-full object-contain">
+          <p class="mt-3 text-center text-[20px] tracking-[0.08em]" data-th="ชุดของขวัญซิกเนเจอร์" data-en="THE SIGNATURE GIFT SET">ชุดของขวัญซิกเนเจอร์</p>
         </div>
         <div>
-          <img data-asset="unboxing" alt="How to open Khlongkwan gift box" class="h-[260px] w-full object-cover md:h-[360px]">
-          <p class="mt-3 text-center text-[12px] tracking-[0.08em]">HOW TO OPEN YOUR BOX</p>
+          <img data-asset="unboxing" alt="How to open Khlongkwan gift box" class="aspect-[4/3] h-auto max-h-[400px] w-full object-contain">
+          <p class="mt-3 text-center text-[20px] tracking-[0.08em]" data-th="วิธีเปิดกล่องของคุณ" data-en="HOW TO OPEN YOUR BOX">วิธีเปิดกล่องของคุณ</p>
         </div>
       </div>
     </section>
 
     <!-- 9. Contact & Social Mockup Buttons -->
     <section class="bg-[#e6d4c9] px-[6vw] py-[70px] text-center md:px-[7vw] md:py-[100px]" id="contact">
-      <div class="text-[10px] uppercase tracking-[0.25em] text-gold">LET'S STAY CONNECTED</div>
-      <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy">Say hello, darling.</h2>
-      <p class="text-[13px] leading-[2]">สอบถามข้อมูลสินค้า การสั่งซื้อ หรือร่วมพูดคุยกับเราได้ผ่านช่องทางโซเชียล</p>
-      <div class="mt-7 flex flex-wrap items-center justify-center gap-[22px]">
-        <a
-          class="relative inline-flex h-[52px] w-[200px] items-center justify-center overflow-hidden no-underline drop-shadow-[0_5px_10px_rgba(73,58,53,0.14)] transition duration-[380ms] ease-spring will-change-transform hover:-translate-y-[9px] hover:scale-[1.09] hover:brightness-[1.03] hover:drop-shadow-[0_16px_24px_rgba(121,44,67,0.26)] focus-visible:-translate-y-[9px] focus-visible:scale-[1.09] focus-visible:outline-none focus-visible:brightness-[1.03] focus-visible:drop-shadow-[0_16px_24px_rgba(121,44,67,0.26)] active:-translate-y-[3px] active:scale-[1.03] active:duration-100 md:h-[58px] md:w-[222px]"
-          href="https://instagram.com/"
-          target="_blank"
-          rel="noopener"
-          aria-label="Instagram"
-        >
-          <img src="./asset/ปุ่ม/IG-BTN.png" alt="Instagram" class="pointer-events-none block h-auto w-[121.6%] max-w-none shrink-0">
-        </a>
-        <a
-          class="relative inline-flex h-[52px] w-[200px] items-center justify-center overflow-hidden no-underline drop-shadow-[0_5px_10px_rgba(73,58,53,0.14)] transition duration-[380ms] ease-spring will-change-transform hover:-translate-y-[9px] hover:scale-[1.09] hover:brightness-[1.03] hover:drop-shadow-[0_16px_24px_rgba(121,44,67,0.26)] focus-visible:-translate-y-[9px] focus-visible:scale-[1.09] focus-visible:outline-none focus-visible:brightness-[1.03] focus-visible:drop-shadow-[0_16px_24px_rgba(121,44,67,0.26)] active:-translate-y-[3px] active:scale-[1.03] active:duration-100 md:h-[58px] md:w-[222px]"
-          href="https://facebook.com/"
-          target="_blank"
-          rel="noopener"
-          aria-label="Facebook"
-        >
-          <img src="./asset/ปุ่ม/Facebook-BTN.png" alt="Facebook" class="pointer-events-none block h-auto w-[121.6%] max-w-none shrink-0">
-        </a>
-        <a
-          class="relative inline-flex h-[52px] w-[200px] items-center justify-center overflow-hidden no-underline drop-shadow-[0_5px_10px_rgba(73,58,53,0.14)] transition duration-[380ms] ease-spring will-change-transform hover:-translate-y-[9px] hover:scale-[1.09] hover:brightness-[1.03] hover:drop-shadow-[0_16px_24px_rgba(121,44,67,0.26)] focus-visible:-translate-y-[9px] focus-visible:scale-[1.09] focus-visible:outline-none focus-visible:brightness-[1.03] focus-visible:drop-shadow-[0_16px_24px_rgba(121,44,67,0.26)] active:-translate-y-[3px] active:scale-[1.03] active:duration-100 md:h-[58px] md:w-[222px]"
-          href="https://www.tiktok.com/"
-          target="_blank"
-          rel="noopener"
-          aria-label="TikTok"
-        >
-          <img src="./asset/ปุ่ม/Tiktok-BTN.png" alt="TikTok" class="pointer-events-none block h-auto w-[121.6%] max-w-none shrink-0">
-        </a>
-      </div>
+      <div class="text-[10px] uppercase tracking-[0.25em] text-gold" data-th="มาติดต่อพูดคุยกัน" data-en="LET'S STAY CONNECTED">มาติดต่อพูดคุยกัน</div>
+      <h2 class="my-3 font-serif text-[clamp(34px,4vw,53px)] font-medium leading-[1.12] text-burgundy" data-th="ทักทายเราได้นะคะ" data-en="Say hello, darling.">ทักทายเราได้นะคะ</h2>
+      <p class="text-[13px] leading-[2]" data-th="สอบถามข้อมูลสินค้า การสั่งซื้อ หรือร่วมพูดคุยกับเราได้ผ่านช่องทางโซเชียล" data-en="Contact us about products, orders, or just to say hello on social media.">สอบถามข้อมูลสินค้า การสั่งซื้อ หรือร่วมพูดคุยกับเราได้ผ่านช่องทางโซเชียล</p>
+      <div class="mt-7 flex flex-wrap items-center justify-center gap-[22px]" id="socialLinks"></div>
     </section>
 
   </main>
 
-  <!-- Footer Component -->
-  <footer class="flex flex-col items-center justify-between gap-5 bg-[#382a28] px-[7vw] py-[55px] text-center text-[#e9d8ce] md:flex-row md:gap-6 md:text-left">
-    <a class="inline-flex shrink-0 items-center rounded-xl px-4 py-3 no-underline" href="#home" aria-label="Khlongkwan Home">
-      <img src="./asset/logo-w.png" alt="Khlongkwan — คล้องขวัญ" class="block h-[80px] w-auto object-contain md:h-[110px]">
-    </a>
-    <p class="text-[20px] tracking-[0.1em]">BEYOND BEAUTY, BEYOND COLORS. · © 2026 KHLONGKWAN</p>
-    <a class="text-[15px] tracking-[0.08em] text-[#f0d9d1] no-underline transition-colors duration-200 hover:text-white" href="#home">BACK TO TOP ↑</a>
-  </footer>
+  <!-- Footer is rendered from the reusable component in scripts/components.js -->
+  <div id="siteFooter"></div>
 
   <!-- Overlay: Product Quick-View Modal -->
   <div class="fixed inset-0 z-50 hidden items-center justify-center bg-[#1d1212]/65 p-5" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalName">
     <div class="relative grid max-h-[90vh] w-[min(850px,100%)] grid-cols-1 overflow-auto bg-ivory md:grid-cols-2">
       <button
-        class="absolute right-3 top-2.5 grid h-[38px] w-[38px] place-items-center rounded-full border-0 bg-transparent text-[28px] leading-none text-burgundy transition duration-[280ms] ease-spring hover:rotate-90 hover:scale-[1.08] hover:bg-burgundy/[0.08] focus-visible:rotate-90 focus-visible:scale-[1.08] focus-visible:bg-burgundy/[0.08] focus-visible:ou      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#story" data-en="OUR STORY">OUR STORY</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#collection" data-en="COLLECTION">COLLECTION</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#colors" data-en="COLOR STORIES">COLOR STORIES</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#quiz" data-en="FIND YOUR COLOR">FIND YOUR COLOR</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#lookbook" data-en="LOOKBOOK">LOOKBOOK</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#craft" data-en="CRAFTSMANSHIP">CRAFT</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#contact" data-en="CONTACT">CONTACT</a>
-    </nav>
-tline-none"
+        class="absolute right-3 top-2.5 grid h-[38px] w-[38px] place-items-center rounded-full border-0 bg-transparent text-[28px] leading-none text-burgundy transition duration-[280ms] ease-spring hover:rotate-90 hover:scale-[1.08] hover:bg-burgundy/[0.08] focus-visible:rotate-90 focus-visible:scale-[1.08] focus-visible:bg-burgundy/[0.08] focus-visible:outline-none"
         type="button"
         data-close="productModal"
         aria-label="Close product modal"
       >×</button>
       <img id="modalImage" class="max-h-[330px] min-h-[260px] w-full cursor-zoom-in object-cover md:h-full md:max-h-none md:min-h-[430px]" alt="Product detail">
       <div class="p-[25px] md:px-[35px] md:py-[45px]">
-        <div class="text-[10px] uppercase tracking-[0.25em] text-gold">KHLONGKWAN SIGNATURE</div>
+        <div class="text-[10px] uppercase tracking-[0.25em] text-gold" data-th="ซิกเนเจอร์คล้องขวัญ" data-en="KHLONGKWAN SIGNATURE">ซิกเนเจอร์คล้องขวัญ</div>
         <h2 class="my-2 font-serif text-[36px] italic text-burgundy" id="modalName"></h2>
         <p class="text-[11px] tracking-[0.12em]" id="modalColor"></p>
         <h3 class="my-3 font-serif text-[24px] text-burgundy">฿1,190</h3>
-        <p class="text-[12px] leading-[2]">กระเป๋าคล้องขวัญดีไซน์ซิกเนเจอร์ ถ่ายทอดความอ่อนหวานของผ้าไทยผ่านลวดลายและดีเทลตกแต่งอย่างประณีต</p>
-        <p class="my-3 text-[10px] leading-[1.7] text-[#967e72]">ภาพและรายละเอียดสินค้าจากชุดภาพที่ผู้ใช้แนบมา · วัสดุ/ขนาดเป็นข้อมูลจำลอง</p>
+        <p class="text-[12px] leading-[2]" data-th="กระเป๋าคล้องขวัญดีไซน์ซิกเนเจอร์ ถ่ายทอดความอ่อนหวานของผ้าไทยผ่านลวดลายและดีเทลตกแต่งอย่างประณีต" data-en="The Khlongkwan signature bag brings the softness of Thai textiles to life through graceful patterns and carefully crafted details.">กระเป๋าคล้องขวัญดีไซน์ซิกเนเจอร์ ถ่ายทอดความอ่อนหวานของผ้าไทยผ่านลวดลายและดีเทลตกแต่งอย่างประณีต</p>
+        <p class="my-3 text-[10px] leading-[1.7] text-[#967e72]" data-th="ภาพและรายละเอียดสินค้าจากชุดภาพที่ผู้ใช้แนบมา · วัสดุ/ขนาดเป็นข้อมูลจำลอง" data-en="Product imagery and details are provided for this prototype · materials and dimensions are illustrative.">ภาพและรายละเอียดสินค้าจากชุดภาพที่ผู้ใช้แนบมา · วัสดุ/ขนาดเป็นข้อมูลจำลอง</p>
         <button
           class="inline-flex items-center justify-center gap-3 border border-burgundy bg-burgundy px-[25px] py-[13px] text-[11px] tracking-[0.12em] text-white transition duration-200 hover:bg-transparent hover:text-burgundy"
           id="modalAdd"
@@ -310,7 +233,7 @@ tline-none"
     aria-label="Shopping bag"
   >
     <div class="flex translate-x-4 items-center justify-between border-b border-line pb-[18px] opacity-0 transition-all delay-[60ms] duration-[440ms] ease-drawer group-[.is-open]:translate-x-0 group-[.is-open]:opacity-100">
-      <h3 class="m-0 font-serif text-[27px] italic text-burgundy">Your shopping bag</h3>
+      <h3 class="m-0 font-serif text-[27px] italic text-burgundy" data-th="ถุงช้อปปิ้งของคุณ" data-en="Your shopping bag">ถุงช้อปปิ้งของคุณ</h3>
       <button
         class="grid h-[42px] w-[42px] place-items-center rounded-full border-0 bg-transparent p-0 text-[30px] leading-none text-burgundy transition duration-[280ms] ease-spring hover:rotate-90 hover:scale-110 hover:bg-burgundy/[0.08] focus-visible:rotate-90 focus-visible:scale-110 focus-visible:bg-burgundy/[0.08] focus-visible:outline-none active:rotate-90 active:scale-[0.94] active:duration-100"
         id="cartClose"
@@ -324,15 +247,15 @@ tline-none"
     ></div>
     <div class="translate-x-4 border-t border-line pt-[17px] opacity-0 transition-all delay-[160ms] duration-[440ms] ease-drawer group-[.is-open]:translate-x-0 group-[.is-open]:opacity-100">
       <div class="mt-2 mb-[17px] flex justify-between text-[14px]">
-        <span>Subtotal</span>
+        <span data-th="ยอดรวม" data-en="Subtotal">ยอดรวม</span>
         <strong id="subtotal">฿0</strong>
       </div>
-      <p class="mb-3 text-[10px] leading-[1.7] text-[#967e72]">ค่าจัดส่งคำนวณภายหลัง · ราคาสินค้าเป็นราคาจำลองสำหรับต้นแบบ</p>
+      <p class="mb-3 text-[10px] leading-[1.7] text-[#967e72]" data-th="ค่าจัดส่งคำนวณภายหลัง · ราคาสินค้าเป็นราคาจำลองสำหรับต้นแบบ" data-en="Shipping is calculated later · product prices are illustrative for this prototype.">ค่าจัดส่งคำนวณภายหลัง · ราคาสินค้าเป็นราคาจำลองสำหรับต้นแบบ</p>
       <button
         class="inline-flex w-full items-center justify-center gap-3 border border-burgundy bg-burgundy px-[25px] py-[13px] text-[11px] tracking-[0.12em] text-white transition duration-200 hover:bg-transparent hover:text-burgundy disabled:hover:bg-burgundy disabled:hover:text-white"
         id="checkoutOpen"
         type="button"
-      >PROCEED TO CHECKOUT →</button>
+      data-th="ดำเนินการสั่งซื้อ →" data-en="PROCEED TO CHECKOUT →">ดำเนินการสั่งซื้อ →</button>
     </div>
   </aside>
 
@@ -345,22 +268,22 @@ tline-none"
         data-close="checkout"
         aria-label="Close checkout"
       >×</button>
-      <div class="text-[10px] uppercase tracking-[0.25em] text-gold">A LOVELY CHOICE</div>
-      <h2 class="my-2 font-serif text-[32px] italic text-burgundy" id="checkoutTitle">Complete your order.</h2>
+      <div class="text-[10px] uppercase tracking-[0.25em] text-gold" data-th="ตัวเลือกที่แสนพิเศษ" data-en="A LOVELY CHOICE">ตัวเลือกที่แสนพิเศษ</div>
+      <h2 class="my-2 font-serif text-[32px] italic text-burgundy" id="checkoutTitle" data-th="กรอกรายละเอียดคำสั่งซื้อ" data-en="Complete your order.">กรอกรายละเอียดคำสั่งซื้อ</h2>
       <form id="checkoutForm">
-        <label class="mb-1.5 mt-[14px] block text-[11px]" for="orderName">ชื่อ-นามสกุล</label>
-        <input class="w-full border border-line bg-white p-3" id="orderName" required placeholder="ชื่อผู้รับสินค้า">
-        <label class="mb-1.5 mt-[14px] block text-[11px]" for="orderPhone">เบอร์โทรศัพท์</label>
+        <label class="mb-1.5 mt-[14px] block text-[11px]" for="orderName" data-th="ชื่อ-นามสกุล" data-en="Full name">ชื่อ-นามสกุล</label>
+        <input class="w-full border border-line bg-white p-3" id="orderName" required placeholder="ชื่อผู้รับสินค้า" data-th-placeholder="ชื่อผู้รับสินค้า" data-en-placeholder="Recipient name">
+        <label class="mb-1.5 mt-[14px] block text-[11px]" for="orderPhone" data-th="เบอร์โทรศัพท์" data-en="Phone number">เบอร์โทรศัพท์</label>
         <input class="w-full border border-line bg-white p-3" id="orderPhone" required inputmode="tel" placeholder="08X-XXX-XXXX">
-        <label class="mb-1.5 mt-[14px] block text-[11px]" for="orderAddress">ที่อยู่จัดส่ง</label>
-        <input class="w-full border border-line bg-white p-3" id="orderAddress" required placeholder="บ้านเลขที่ ถนน เขต/อำเภอ จังหวัด">
-        <label class="mb-1.5 mt-[14px] block text-[11px]" for="orderEmail">อีเมล (ไม่บังคับ)</label>
+        <label class="mb-1.5 mt-[14px] block text-[11px]" for="orderAddress" data-th="ที่อยู่จัดส่ง" data-en="Shipping address">ที่อยู่จัดส่ง</label>
+        <input class="w-full border border-line bg-white p-3" id="orderAddress" required placeholder="บ้านเลขที่ ถนน เขต/อำเภอ จังหวัด" data-th-placeholder="บ้านเลขที่ ถนน เขต/อำเภอ จังหวัด" data-en-placeholder="Street, district, city, province">
+        <label class="mb-1.5 mt-[14px] block text-[11px]" for="orderEmail" data-th="อีเมล (ไม่บังคับ)" data-en="Email (optional)">อีเมล (ไม่บังคับ)</label>
         <input class="w-full border border-line bg-white p-3" id="orderEmail" type="email" placeholder="you@example.com">
-        <p class="mt-3 text-[10px] leading-[1.7] text-[#967e72]">ระบบนี้เป็นการจำลองการสั่งซื้อ ไม่มีการตัดเงินจริงหรือส่งข้อมูลไปยังระบบภายนอก</p>
+        <p class="mt-3 text-[10px] leading-[1.7] text-[#967e72]" data-th="ระบบนี้เป็นการจำลองการสั่งซื้อ ไม่มีการตัดเงินจริงหรือส่งข้อมูลไปยังระบบภายนอก" data-en="This is a demo checkout. No payment is taken and no information is sent to an external system.">ระบบนี้เป็นการจำลองการสั่งซื้อ ไม่มีการตัดเงินจริงหรือส่งข้อมูลไปยังระบบภายนอก</p>
         <button
           class="mt-5 inline-flex w-full items-center justify-center gap-3 border border-burgundy bg-burgundy px-[25px] py-[13px] text-[11px] tracking-[0.12em] text-white transition duration-200 hover:bg-transparent hover:text-burgundy"
           type="submit"
-        >PLACE DEMO ORDER →</button>
+        data-th="ยืนยันคำสั่งซื้อทดลอง →" data-en="PLACE DEMO ORDER →">ยืนยันคำสั่งซื้อทดลอง →</button>
       </form>
     </div>
   </div>

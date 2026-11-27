@@ -12,6 +12,8 @@
     activeProduct: PRODUCTS[0],
     lang: 'th',
     slide: 0,
+    heroTimer: null,
+    dragStart: null,
     toastTimer: null
   };
 
@@ -38,15 +40,42 @@
     });
   }
 
+  function renderChrome() {
+    $('#siteHeader').innerHTML = Components.Navbar();
+    $('#siteFooter').innerHTML = Components.Footer();
+    $('#socialLinks').innerHTML = Components.SocialLinks();
+    applyLanguage();
+  }
+
+  function applyLanguage() {
+    const language = state.lang;
+    document.documentElement.lang = language;
+    document.title = language === 'en'
+      ? 'Khlongkwan — Beyond Beauty, Beyond Colors'
+      : 'คล้องขวัญ — งดงามเหนือกาลเวลา สีสันเหนือคำบรรยาย';
+    document.querySelectorAll('[data-th][data-en]').forEach((element) => {
+      element.textContent = element.dataset[language];
+    });
+    document.querySelectorAll('[data-th-html][data-en-html]').forEach((element) => {
+      element.innerHTML = element.dataset[`${language}Html`];
+    });
+    document.querySelectorAll('[data-th-aria][data-en-aria]').forEach((element) => {
+      element.setAttribute('aria-label', element.dataset[`${language}Aria`]);
+    });
+    document.querySelectorAll('[data-th-placeholder][data-en-placeholder]').forEach((element) => {
+      element.setAttribute('placeholder', element.dataset[`${language}Placeholder`]);
+    });
+  }
+
   function renderCollection() {
     $('#products').innerHTML = PRODUCTS.map((product) =>
-      Components.ProductCard(product, PRODUCTS, ASSETS, PRICE)
+      Components.ProductCard(product, PRODUCTS, ASSETS, PRICE, state.lang)
     ).join('');
   }
 
   function renderColorStories() {
     $('#colorGrid').innerHTML = PRODUCTS.map((product) =>
-      Components.ColorStoryCard(product, ASSETS)
+      Components.ColorStoryCard(product, ASSETS, state.lang)
     ).join('');
   }
 
@@ -57,8 +86,8 @@
     $('#cartCount').textContent = count;
     $('#subtotal').textContent = Components.formatPrice(subtotal);
     $('#cartItems').innerHTML = state.cart.length
-      ? state.cart.map((item) => Components.CartItem(item, ASSETS, PRICE)).join('')
-      : '<div class="px-2.5 py-[55px] text-center text-[13px] text-[#987f73]">Your bag is waiting for something lovely.</div>';
+      ? state.cart.map((item) => Components.CartItem(item, ASSETS, PRICE, state.lang)).join('')
+      : `<div class="px-2.5 py-[55px] text-center text-[13px] text-[#987f73]">${state.lang === 'en' ? 'Your bag is waiting for something lovely.' : 'ถุงช้อปปิ้งของคุณกำลังรอสิ่งน่ารัก ๆ อยู่'}</div>`;
 
     const checkoutBtn = $('#checkoutOpen');
     checkoutBtn.disabled = !state.cart.length;
@@ -123,6 +152,39 @@
     });
   }
 
+  function restartHeroAutoplay() {
+    clearInterval(state.heroTimer);
+    state.heroTimer = setInterval(() => {
+      setHeroSlide((state.slide + 1) % HERO_SLIDES.length);
+    }, 6500);
+  }
+
+  function bindHeroDragging() {
+    const hero = $('#home');
+
+    hero.addEventListener('pointerdown', (event) => {
+      if (event.target.closest('a, button')) return;
+      state.dragStart = { x: event.clientX, y: event.clientY, pointerId: event.pointerId };
+      hero.setPointerCapture(event.pointerId);
+    });
+
+    hero.addEventListener('pointerup', (event) => {
+      if (!state.dragStart || state.dragStart.pointerId !== event.pointerId) return;
+      const deltaX = event.clientX - state.dragStart.x;
+      const deltaY = event.clientY - state.dragStart.y;
+      state.dragStart = null;
+
+      if (Math.abs(deltaX) < 45 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+      const next = (state.slide + (deltaX < 0 ? 1 : -1) + HERO_SLIDES.length) % HERO_SLIDES.length;
+      setHeroSlide(next);
+      restartHeroAutoplay();
+    });
+
+    hero.addEventListener('pointercancel', () => {
+      state.dragStart = null;
+    });
+  }
+
   function openCart() {
     const panel = $('#cartPanel');
     const backdrop = $('#cartBackdrop');
@@ -175,7 +237,11 @@
       }
 
       const dotBtn = e.target.closest('[data-slide]');
-      if (dotBtn) return setHeroSlide(Number(dotBtn.dataset.slide));
+      if (dotBtn) {
+        setHeroSlide(Number(dotBtn.dataset.slide));
+        restartHeroAutoplay();
+        return;
+      }
 
       if (e.target === $('#productModal') || e.target === $('#checkout')) {
         closeModal(e.target);
@@ -217,6 +283,7 @@
       const navlinks = $('#navlinks');
       navlinks.classList.toggle('hidden');
       navlinks.classList.toggle('flex');
+      $('#menuToggle').setAttribute('aria-expanded', String(!navlinks.classList.contains('hidden')));
     });
 
     document.querySelectorAll('#navlinks a').forEach((link) => {
@@ -224,24 +291,26 @@
         const navlinks = $('#navlinks');
         navlinks.classList.add('hidden');
         navlinks.classList.remove('flex');
+        $('#menuToggle').setAttribute('aria-expanded', 'false');
       });
     });
 
     $('#langToggle').addEventListener('click', () => {
       state.lang = state.lang === 'th' ? 'en' : 'th';
-      document.documentElement.lang = state.lang;
-      showToast(
-        state.lang === 'en'
-          ? 'English labels selected · Thai product copy retained'
-          : 'เปลี่ยนกลับเป็นภาษาไทยแล้ว'
-      );
+      applyLanguage();
+      renderCollection();
+      renderColorStories();
+      renderCart();
+      showToast(state.lang === 'en' ? 'Language changed to English' : 'เปลี่ยนภาษาเป็นไทยแล้ว');
     });
   }
 
   function init() {
+    renderChrome();
     hydrateStaticAssets();
     setHeroSlide(0);
-    setInterval(() => setHeroSlide((state.slide + 1) % HERO_SLIDES.length), 6500);
+    restartHeroAutoplay();
+    bindHeroDragging();
     renderCollection();
     renderColorStories();
     renderCart();

@@ -40,56 +40,66 @@ window.KhlongkwanData = {
       id: 'bussaba',
       name: 'BUSSABA',
       color: 'PINK · ชมพู',
+      colorEn: 'PINK',
       key: 'pink',
       hex: '#DDA5AD',
       image: 'bag_pink',
       storyImage: 'story_pink',
       story: 'อ่อนหวาน สดใส โรแมนติก และมีความขี้เล่น',
-      colorStory: 'สีชมพู — ความอ่อนโยนที่กล้าเปล่งประกาย สดใส โรแมนติก และเต็มไปด้วยความทรงจำดี ๆ'
+      colorStory: 'สีชมพู — ความอ่อนโยนที่กล้าเปล่งประกาย สดใส โรแมนติก และเต็มไปด้วยความทรงจำดี ๆ',
+      colorStoryEn: 'Pink — gentle yet radiant, joyful, romantic, and full of beautiful memories.'
     },
     {
       id: 'naphalai',
       name: 'NAPHALAI',
       color: 'BLUE · ฟ้า',
+      colorEn: 'BLUE',
       key: 'blue',
       hex: '#9BB9D5',
       image: 'bag_blue',
       storyImage: 'story_blue',
       story: 'สงบ ละมุน อิสระ และเปี่ยมด้วยความฝัน',
-      colorStory: 'สีฟ้า — อิสระเหมือนท้องฟ้าและทะเล สงบ ละมุน แต่มีความฝันที่ชัดเจน'
+      colorStory: 'สีฟ้า — อิสระเหมือนท้องฟ้าและทะเล สงบ ละมุน แต่มีความฝันที่ชัดเจน',
+      colorStoryEn: 'Blue — as free as the sky and sea: calm, gentle, and guided by clear dreams.'
     },
     {
       id: 'morakot',
       name: 'MORAKOT',
       color: 'GREEN · เขียว',
+      colorEn: 'GREEN',
       key: 'green',
       hex: '#9BA88B',
       image: 'bag_green',
       storyImage: 'story_green',
       story: 'สดชื่น เป็นธรรมชาติ และมั่นใจในความเรียบง่าย',
-      colorStory: 'สีเขียว — พลังของการเริ่มต้นใหม่ สดชื่น เป็นธรรมชาติ และมั่นใจในตัวเอง'
+      colorStory: 'สีเขียว — พลังของการเริ่มต้นใหม่ สดชื่น เป็นธรรมชาติ และมั่นใจในตัวเอง',
+      colorStoryEn: 'Green — the energy of a fresh start: refreshing, natural, and confidently simple.'
     },
     {
       id: 'saithong',
       name: 'SAI THONG',
       color: 'CHAMPAGNE · ครีมทอง',
+      colorEn: 'CHAMPAGNE',
       key: 'cream',
       hex: '#C3A477',
       image: 'bag_champagne',
       storyImage: 'story_champagne',
       story: 'สง่างาม อบอุ่น คลาสสิก และเหนือกาลเวลา',
-      colorStory: 'แชมเปญ — ความงามที่ไม่ต้องพยายาม อบอุ่น สุขุม และสง่างามเหนือกาลเวลา'
+      colorStory: 'แชมเปญ — ความงามที่ไม่ต้องพยายาม อบอุ่น สุขุม และสง่างามเหนือกาลเวลา',
+      colorStoryEn: 'Champagne — effortless beauty, warm and composed with timeless elegance.'
     },
     {
       id: 'ninkan',
       name: 'NIN KAN',
       color: 'BLACK · ดำ',
+      colorEn: 'BLACK',
       key: 'black',
       hex: '#493A35',
       image: 'bag_black',
       storyImage: 'story_black',
       story: 'มีเสน่ห์ ลึกลับ เท่ และโดดเด่นอย่างมีชั้นเชิง',
-      colorStory: 'สีดำ — เสน่ห์ของความแตกต่าง ลึกลับ มั่นใจ และโดดเด่นในแบบที่ไม่ต้องเอ่ยคำ'
+      colorStory: 'สีดำ — เสน่ห์ของความแตกต่าง ลึกลับ มั่นใจ และโดดเด่นในแบบที่ไม่ต้องเอ่ยคำ',
+      colorStoryEn: 'Black — the allure of contrast: mysterious, confident, and striking without a word.'
     }
   ]
 };
