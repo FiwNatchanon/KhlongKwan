@@ -1,0 +1,13 @@
+{
+  "name": "khlongkwan-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Khlongkwan Thai-inspired handbag landing page built with Tailwind CSS",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./styles/tailwind.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./styles/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
