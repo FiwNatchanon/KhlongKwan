@@ -22,31 +22,19 @@
 
   <!-- Navbar Component -->
   <header class="sticky top-0 z-20 flex h-[65px] items-center justify-between border-b border-line bg-ivory/95 px-[18px] backdrop-blur-md md:h-[76px] md:px-[5vw]">
-    <button
-      class="relative block border-0 bg-transparent text-[18px] text-burgundy md:hidden"
-      id="menuToggle"
-      type="button"
-      aria-label="Open menu"
-    >☰</button>
-
+    <!-- Logo (left on mobile, stays left on desktop) -->
     <a class="inline-flex shrink-0 items-center no-underline" href="#home" aria-label="Khlongkwan Home">
       <img src="./asset/logo.png" alt="Khlongkwan — คล้องขวัญ" class="block h-[46px] w-auto object-contain md:h-[58px]">
     </a>
 
+    <!-- Desktop nav links (hidden on mobile) -->
     <nav
-      class="hidden items-start gap-6 border-b border-line bg-ivory p-[22px] max-md:absolute max-md:left-0 max-md:right-0 max-md:top-[65px] max-md:flex-col md:flex md:items-center md:gap-3 md:border-b-0 md:bg-transparent md:p-0 lg:gap-6"
+      class="hidden items-start gap-6 border-b border-line bg-ivory p-[22px] max-md:absolute max-md:left-0 max-md:right-0 max-md:top-[65px] max-md:flex-col max-md:z-30 md:flex md:items-center md:gap-3 md:border-b-0 md:bg-transparent md:p-0 lg:gap-6"
       id="navlinks"
       aria-label="Primary navigation"
     >
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#story" data-en="OUR STORY">OUR STORY</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#collection" data-en="COLLECTION">COLLECTION</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#colors" data-en="COLOR STORIES">COLOR STORIES</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#quiz" data-en="FIND YOUR COLOR">FIND YOUR COLOR</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#lookbook" data-en="LOOKBOOK">LOOKBOOK</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#craft" data-en="CRAFTSMANSHIP">CRAFT</a>
-      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#contact" data-en="CONTACT">CONTACT</a>
-    </nav>
 
+    <!-- Right controls: TH/EN, Cart, Hamburger (mobile only) -->
     <div class="flex items-center gap-[15px]">
       <button
         class="relative border-0 bg-transparent text-[18px] text-burgundy"
@@ -65,6 +53,12 @@
           id="cartCount"
         >0</span>
       </button>
+      <button
+        class="relative block border-0 bg-transparent text-[22px] leading-none text-burgundy md:hidden"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+      >☰</button>
     </div>
   </header>
 
@@ -262,19 +256,27 @@
   </main>
 
   <!-- Footer Component -->
-  <footer class="flex flex-col items-center justify-between gap-[14px] bg-[#382a28] px-[7vw] py-[45px] text-center text-[#e9d8ce] md:flex-row md:text-left">
-    <a class="inline-flex shrink-0 items-center rounded-xl bg-ivory px-4 py-2 no-underline shadow-[0_4px_14px_rgba(0,0,0,0.18)]" href="#home" aria-label="Khlongkwan Home">
-      <img src="./asset/logo.png" alt="Khlongkwan — คล้องขวัญ" class="block h-12 w-auto object-contain md:h-[56px]">
+  <footer class="flex flex-col items-center justify-between gap-5 bg-[#382a28] px-[7vw] py-[55px] text-center text-[#e9d8ce] md:flex-row md:gap-6 md:text-left">
+    <a class="inline-flex shrink-0 items-center rounded-xl px-4 py-3 no-underline" href="#home" aria-label="Khlongkwan Home">
+      <img src="./asset/logo-w.png" alt="Khlongkwan — คล้องขวัญ" class="block h-[80px] w-auto object-contain md:h-[110px]">
     </a>
-    <p class="text-[10px] tracking-[0.1em]">BEYOND BEAUTY, BEYOND COLORS. · © 2026 KHLONGKWAN</p>
-    <a class="text-[11px] tracking-[0.08em] text-[#f0d9d1] no-underline transition-colors duration-200 hover:text-white" href="#home">BACK TO TOP ↑</a>
+    <p class="text-[20px] tracking-[0.1em]">BEYOND BEAUTY, BEYOND COLORS. · © 2026 KHLONGKWAN</p>
+    <a class="text-[15px] tracking-[0.08em] text-[#f0d9d1] no-underline transition-colors duration-200 hover:text-white" href="#home">BACK TO TOP ↑</a>
   </footer>
 
   <!-- Overlay: Product Quick-View Modal -->
   <div class="fixed inset-0 z-50 hidden items-center justify-center bg-[#1d1212]/65 p-5" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalName">
     <div class="relative grid max-h-[90vh] w-[min(850px,100%)] grid-cols-1 overflow-auto bg-ivory md:grid-cols-2">
       <button
-        class="absolute right-3 top-2.5 grid h-[38px] w-[38px] place-items-center rounded-full border-0 bg-transparent text-[28px] leading-none text-burgundy transition duration-[280ms] ease-spring hover:rotate-90 hover:scale-[1.08] hover:bg-burgundy/[0.08] focus-visible:rotate-90 focus-visible:scale-[1.08] focus-visible:bg-burgundy/[0.08] focus-visible:outline-none"
+        class="absolute right-3 top-2.5 grid h-[38px] w-[38px] place-items-center rounded-full border-0 bg-transparent text-[28px] leading-none text-burgundy transition duration-[280ms] ease-spring hover:rotate-90 hover:scale-[1.08] hover:bg-burgundy/[0.08] focus-visible:rotate-90 focus-visible:scale-[1.08] focus-visible:bg-burgundy/[0.08] focus-visible:ou      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#story" data-en="OUR STORY">OUR STORY</a>
+      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#collection" data-en="COLLECTION">COLLECTION</a>
+      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#colors" data-en="COLOR STORIES">COLOR STORIES</a>
+      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#quiz" data-en="FIND YOUR COLOR">FIND YOUR COLOR</a>
+      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#lookbook" data-en="LOOKBOOK">LOOKBOOK</a>
+      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#craft" data-en="CRAFTSMANSHIP">CRAFT</a>
+      <a class="text-[12px] tracking-[0.08em] text-brown no-underline transition-colors duration-200 hover:text-burgundy md:text-[9px] lg:text-[11px]" href="#contact" data-en="CONTACT">CONTACT</a>
+    </nav>
+tline-none"
         type="button"
         data-close="productModal"
         aria-label="Close product modal"
