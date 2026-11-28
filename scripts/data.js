@@ -3,7 +3,7 @@
  * All image paths resolve relative to the root index.html for local and Vercel hosting.
  */
 window.KhlongkwanData = {
-  PRICE: 1190,
+  PRICE: 1690,
 
   ASSETS: {
     style_pink: './asset/style_pink.webp',

@@ -46,11 +46,17 @@ window.KhlongkwanComponents = {
   /** Render the shared site footer. */
   Footer() {
     return `
-      <footer class="flex flex-col items-center justify-between gap-5 bg-[#382a28] px-[7vw] py-[55px] text-center text-[#e9d8ce] md:flex-row md:gap-6 md:text-left">
+      <footer class="flex flex-col items-center gap-6 bg-[#382a28] px-[7vw] py-[42px] text-center text-[#e9d8ce] xl:flex-row xl:justify-between xl:gap-5">
         <a class="inline-flex shrink-0 items-center rounded-xl px-4 py-3 no-underline" href="#home" aria-label="Khlongkwan Home">
-          <img src="./asset/logo-w.png" alt="Khlongkwan — คล้องขวัญ" class="block h-[80px] w-auto object-contain md:h-[110px]">
+          <img src="./asset/logo-w.png" alt="Khlongkwan — คล้องขวัญ" class="block h-[80px] w-auto object-contain md:h-[90px]">
         </a>
-        <p class="text-[20px] tracking-[0.1em]">BEYOND BEAUTY, BEYOND COLORS. · © 2026 KHLONGKWAN</p>
+        <div class="flex flex-col items-center gap-3">
+          <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[14px]">
+            <a class="text-[#f0d9d1] no-underline transition-colors hover:text-white" href="tel:+6620000000">Tel: +66 2 000 0000</a>
+            <a class="text-[#f0d9d1] no-underline transition-colors hover:text-white" href="mailto:hello@khlongkwan.com">Email: hello@khlongkwan.com</a>
+          </div>
+          <p class="text-[13px] tracking-[0.08em] xl:whitespace-nowrap">BEYOND BEAUTY, BEYOND COLORS. · © 2026 KHLONGKWAN</p>
+        </div>
         <a class="text-[15px] tracking-[0.08em] text-[#f0d9d1] no-underline transition-colors duration-200 hover:text-white" href="#home" data-th="กลับขึ้นด้านบน ↑" data-en="BACK TO TOP ↑">กลับขึ้นด้านบน ↑</a>
       </footer>
     `;
