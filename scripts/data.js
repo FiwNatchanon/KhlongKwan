@@ -9,6 +9,7 @@ window.KhlongkwanData = {
     style_pink: './asset/style_pink.webp',
     product_scene: './asset/product_scene.webp',
     craft: './asset/craft.webp',
+    workshop: './asset/พวงกุญแจโบว์ลูกไม้หรูวินเทจ.png',
     editorial: './asset/editorial.webp',
     model: './asset/model.webp',
     magazine: './asset/magazine.webp',
